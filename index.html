@@ -114,7 +114,7 @@
 <header><div class="wrap">
   <div class="tag">// APPLIED AI / ML ENGINEER · ALEXANDRIA, EGYPT</div>
   <h1>Abdelrahman<br>Ezz-Eldin</h1>
-  <p class="lede">Computer Engineering student building and deploying end-to-end LLM and ML systems — from retrieval-augmented generation and Arabic NLP to predictive modeling — across local and cloud infrastructure.</p>
+  <p class="lede">Computer Engineering student building and deploying end-to-end LLM and ML systems — from fully on-device voice AI and retrieval-augmented generation to Arabic NLP and predictive modeling — across local and cloud infrastructure.</p>
   <div class="cta">
     <a class="btn primary" href="#work">View Work</a>
     <a class="btn ghost" href="https://github.com/abdelrahman-ezz46" target="_blank" rel="noopener">GitHub</a>
@@ -125,10 +125,19 @@
 <section id="work"><div class="wrap">
   <div class="shead"><span class="snum">01</span><h2>Selected Work</h2></div>
 
+  <a class="proj reveal" href="https://github.com/abdelrahman-ezz46/echotype" target="_blank" rel="noopener">
+    <div class="ptitle">EchoType</div>
+    <div class="pmeta">VOICE AI · ON-DEVICE · MACOS + WINDOWS · OPEN SOURCE</div>
+    <p class="pdesc">A privacy-first dictation app that inserts clean, formatted text at the cursor in any application, running entirely on-device with zero cloud calls. Reaches ~0.14 real-time factor (≈7× faster than real time) speech-to-text with Whisper large-v3-turbo (Apple MLX/Metal on macOS, faster-whisper on Windows), cleaned by an in-process LLM (Qwen2.5-3B via llama.cpp) with a self-learning personal dictionary and prompt-injection guards. Ships first-class Arabic + English with RTL handling, on-device Arabic→English speech translation, and intra-sentence code-switching.</p>
+    <div class="stack">
+      <span class="chip">Python</span><span class="chip">Whisper large-v3-turbo</span><span class="chip">llama.cpp</span><span class="chip">Apple MLX / Metal</span><span class="chip">VAD</span><span class="chip">macOS Accessibility API</span><span class="chip">Arabic RTL</span>
+    </div>
+  </a>
+
   <a class="proj reveal" href="https://abdos-rag.duckdns.org/" target="_blank" rel="noopener">
     <div class="ptitle">Advanced Multimodal RAG Pipeline</div>
     <div class="pmeta">RAG · MULTIMODAL · LOCAL + CLOUD (AWS) · LIVE</div>
-    <p class="pdesc">End-to-end retrieval-augmented generation over PDFs, images, audio, video, and code — built in two deployment configurations: a fully local stack (Ollama + ChromaDB) and a cloud stack on AWS EC2 (hosted models + Pinecone). Hybrid retrieval fuses dense embeddings and BM25 via Reciprocal Rank Fusion, with a Streamlit chat interface offering source attribution and multi-turn history.</p>
+    <p class="pdesc">End-to-end retrieval-augmented generation over PDFs, images, audio, video, and code — built in two deployment configurations: a fully local stack (Ollama + ChromaDB) and a cloud stack on AWS EC2 (hosted models + Pinecone). Hybrid retrieval fuses dense embeddings and BM25 via Reciprocal Rank Fusion, with Anthropic-style contextual retrieval and agentic semantic chunking, plus a Streamlit chat interface offering source attribution and multi-turn history.</p>
     <div class="stack">
       <span class="chip">Python</span><span class="chip">Ollama</span><span class="chip">ChromaDB</span><span class="chip">Pinecone</span><span class="chip">AWS EC2</span><span class="chip">BM25 / RRF</span><span class="chip">Whisper</span><span class="chip">LLaVA</span><span class="chip">Streamlit</span>
     </div>
@@ -136,6 +145,15 @@
       <span class="repolink" data-url="https://abdos-rag.duckdns.org/">↗ Live demo</span>
       <span class="repolink" data-url="https://github.com/abdelrahman-ezz46/Advanced-Rag">↗ Local repo</span>
       <span class="repolink" data-url="https://github.com/abdelrahman-ezz46/Cloud_RAG_AWS">↗ Cloud (AWS) repo</span>
+    </div>
+  </a>
+
+  <a class="proj reveal" href="https://github.com/abdelrahman-ezz46/ai-agent-system" target="_blank" rel="noopener">
+    <div class="ptitle">Terminal AI Agent</div>
+    <div class="pmeta">AGENTIC · AUTONOMOUS · MULTI-PROVIDER</div>
+    <p class="pdesc">An autonomous computer-use agent operating the local machine through a think–act–observe tool loop behind a provider-agnostic adapter (Claude + any OpenAI-compatible model), swappable from one config line. Two-tier long-term memory uses semantic recall (embeddings + cosine similarity, keyword fallback) to retrieve only goal-relevant facts per session, cutting token usage as history grows — with human-in-the-loop safety (path sandbox, destructive-command detection, confirmation gate) and a drop-in skills system.</p>
+    <div class="stack">
+      <span class="chip">Python</span><span class="chip">Claude API</span><span class="chip">OpenAI-compatible</span><span class="chip">Embeddings</span><span class="chip">Rich</span><span class="chip">Textual</span>
     </div>
   </a>
 
@@ -172,21 +190,24 @@
   <div class="grid">
     <div class="about reveal">
       <p>I'm a Computer Engineering student at Pharos University in Alexandria, focused on applied AI — building systems that actually ship, not just notebooks.</p>
-      <p>My work spans retrieval-augmented generation, Arabic NLP, and predictive modeling, and I'm comfortable taking a project from data and model selection all the way through to a deployed, demoable interface on both local and cloud (AWS) environments.</p>
+      <p>My work spans on-device voice AI, retrieval-augmented generation, Arabic NLP, and predictive modeling, and I'm comfortable taking a project from data and model selection all the way through to a deployed, demoable interface on both local and cloud (AWS) environments. My differentiator is Arabic-first NLP paired with fully on-device LLM inference.</p>
       <p>I'm currently seeking an applied AI / ML engineering internship where I can build production systems and keep learning fast.</p>
     </div>
     <div class="skills reveal">
       <div class="skblock"><div class="sklabel">AI / ML</div><div class="sklist">
-        <span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">HuggingFace</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Prompt Engineering</span>
+        <span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">HuggingFace</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Fine-tuning</span><span class="chip">Agentic Systems</span><span class="chip">Prompt Engineering</span><span class="chip">On-device LLM (llama.cpp)</span>
       </div></div>
       <div class="skblock"><div class="sklabel">Languages</div><div class="sklist">
-        <span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span>
+        <span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Bash</span>
       </div></div>
       <div class="skblock"><div class="sklabel">Cloud / MLOps</div><div class="sklist">
-        <span class="chip">AWS EC2</span><span class="chip">Pinecone</span><span class="chip">ChromaDB</span><span class="chip">Ollama</span><span class="chip">HF Spaces</span>
+        <span class="chip">AWS EC2</span><span class="chip">Docker</span><span class="chip">Pinecone</span><span class="chip">ChromaDB</span><span class="chip">Ollama</span><span class="chip">HF Spaces</span>
+      </div></div>
+      <div class="skblock"><div class="sklabel">Speech / Multimodal</div><div class="sklist">
+        <span class="chip">Whisper</span><span class="chip">VAD</span><span class="chip">Apple MLX / Metal</span><span class="chip">Docling</span><span class="chip">LLaVA</span>
       </div></div>
       <div class="skblock"><div class="sklabel">Tools &amp; Data</div><div class="sklist">
-        <span class="chip">Git</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL</span>
+        <span class="chip">Git</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL</span><span class="chip">BM25 / Embeddings</span>
       </div></div>
     </div>
   </div>
