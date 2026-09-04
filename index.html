@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Abdelrahman Ezz-Eldin — AI / ML Engineer</title>
-<meta name="description" content="Computer Engineering student in Alexandria building retrieval-grounded AI systems — hybrid RAG, Arabic NLP, and predictive modelling — deployed locally and on AWS.">
+<meta name="description" content="AI/ML engineer and Computer Engineering student in Alexandria. Arabic-first NLP, on-device LLM inference, agentic systems and hybrid RAG — shipped end to end, local and on AWS.">
 <meta name="author" content="Abdelrahman Ezz-Eldin">
 <meta name="theme-color" content="#0a0a0c">
 <link rel="canonical" href="https://abdelrahman-ezz46.github.io/">
@@ -12,10 +12,10 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdelrahman-ezz46.github.io/">
 <meta property="og:title" content="Abdelrahman Ezz-Eldin — AI / ML Engineer">
-<meta property="og:description" content="Retrieval-grounded AI systems that show their work. Hybrid RAG, Arabic NLP, applied ML — shipped local and on AWS.">
+<meta property="og:description" content="Arabic-first AI, built end to end, running on-device. Voice dictation, hybrid RAG, autonomous agents — shipped local and on AWS.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Abdelrahman Ezz-Eldin — AI / ML Engineer">
-<meta name="twitter:description" content="Retrieval-grounded AI systems that show their work.">
+<meta name="twitter:description" content="Arabic-first AI, built end to end, running on-device.">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0c'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23ff5b29'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23ff5b29' stroke-opacity='.45' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23ff5b29' stroke-opacity='.2' stroke-width='2'/%3E%3C/svg%3E">
 
@@ -33,7 +33,7 @@
   "url": "https://abdelrahman-ezz46.github.io/",
   "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Pharos University in Alexandria" },
-  "knowsAbout": ["Retrieval-Augmented Generation","Arabic NLP","Machine Learning","PyTorch","LangChain","FastAPI","AWS"],
+  "knowsAbout": ["Retrieval-Augmented Generation","Arabic NLP","On-device LLM inference","Agentic systems","Speech-to-text","Machine Learning","PyTorch","LangChain","FastAPI","Docker","AWS"],
   "sameAs": [
     "https://github.com/abdelrahman-ezz46",
     "https://www.linkedin.com/in/abdelrahman-ezz-44011a392/"
@@ -361,6 +361,8 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
 .step p{font-size:11.5px;line-height:1.55;color:var(--dim)}
 
 /* project cards */
+.feature + .feature{margin-top:16px}
+.feat-lede code{font-family:var(--mono);font-size:.88em;color:var(--fg);background:var(--line-2);padding:2px 6px;border-radius:5px}
 .proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
 .proj{
   border:1px solid var(--line);border-radius:16px;padding:clamp(22px,2.4vw,30px);background:var(--bg-2);
@@ -376,6 +378,18 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
 .proj h3{font-family:var(--display);font-weight:600;font-size:clamp(19px,1.9vw,23px);letter-spacing:-.028em;line-height:1.12}
 .proj p{font-size:14px;line-height:1.65;color:var(--dim);flex:1}
 .proj .ilink{margin-top:2px;align-self:flex-start}
+
+/* experience */
+.job{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--bg-2);padding:clamp(24px,3vw,44px)}
+.job::before{content:'';position:absolute;inset:0;background:radial-gradient(80% 60% at 0% 0%,var(--tint),transparent 62%);pointer-events:none}
+.job-head{position:relative;display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between;align-items:baseline;padding-bottom:22px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.job-role{font-family:var(--display);font-weight:700;font-size:clamp(23px,3.2vw,38px);letter-spacing:-.032em;line-height:1.06}
+.job-role em{font-style:normal;color:var(--accent)}
+.job-when{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.job-list{position:relative;display:grid;gap:17px;margin-bottom:28px;list-style:none}
+.job-list li{position:relative;padding-left:23px;font-size:15px;line-height:1.66;color:var(--fg-2);max-width:80ch}
+.job-list li::before{content:'';position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.job-list b{color:var(--fg);font-weight:500}
 
 /* ============================================================
    11. STACK MATRIX
@@ -511,6 +525,7 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
 
     <div class="nav-links" id="navlinks">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#stack">Stack</a>
       <a href="#education">Education</a>
@@ -541,10 +556,11 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
 
 <div class="menu" id="menu" data-open="false">
   <a class="m-link" href="#about"><u>01</u> About</a>
-  <a class="m-link" href="#work"><u>02</u> Work</a>
-  <a class="m-link" href="#stack"><u>03</u> Stack</a>
-  <a class="m-link" href="#education"><u>04</u> Education</a>
-  <a class="m-link" href="#contact"><u>05</u> Contact</a>
+  <a class="m-link" href="#experience"><u>02</u> Experience</a>
+  <a class="m-link" href="#work"><u>03</u> Work</a>
+  <a class="m-link" href="#stack"><u>04</u> Stack</a>
+  <a class="m-link" href="#education"><u>05</u> Education</a>
+  <a class="m-link" href="#contact"><u>06</u> Contact</a>
   <div class="menu-foot">
     <div style="display:flex;gap:22px;flex-wrap:wrap">
       <a class="ilink" href="AbdelrahmanEzz_CV.pdf" target="_blank" rel="noopener">Résumé PDF <span class="arw" aria-hidden="true">↗</span></a>
@@ -577,17 +593,17 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
     </p>
 
     <h1 class="display hero-title">
-      <span class="line"><span>Retrieval-grounded</span></span>
-      <span class="line"><span>AI systems that</span></span>
-      <span class="line"><span class="ital">show their work.</span></span>
+      <span class="line"><span>Arabic-first AI,</span></span>
+      <span class="line"><span>built end to end,</span></span>
+      <span class="line"><span class="ital">running on-device.</span></span>
     </h1>
 
     <div class="hero-body">
       <div>
         <p class="lede">
-          I&nbsp;build and deploy end-to-end LLM and ML systems — hybrid retrieval, Arabic NLP,
-          and predictive modelling — and I&nbsp;take them all the way to something you can open
-          in a browser and click. Currently reading Computer Engineering at Pharos University.
+          I&nbsp;build and ship complete LLM and ML systems — voice dictation that never leaves your
+          machine, hybrid retrieval, autonomous agents, Arabic NLP — across local, desktop and AWS.
+          Computer Engineering at Pharos University, with a software engineering internship behind me.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work">See the work <span class="arw" aria-hidden="true">↗</span></a>
@@ -598,9 +614,9 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
     </div>
 
     <dl class="hero-meta">
-      <div><dt>Focus</dt><dd>RAG · Arabic NLP · Applied ML</dd></div>
-      <div><dt>Currently</dt><dd>Multimodal retrieval on AWS EC2</dd></div>
-      <div><dt>Education</dt><dd>B.Sc. Computer Engineering · 2028</dd></div>
+      <div><dt>Focus</dt><dd>On-device LLMs · RAG · Agents</dd></div>
+      <div><dt>Experience</dt><dd>SWE Intern at Parot · 2026</dd></div>
+      <div><dt>Education</dt><dd>B.Sc. Computer Engineering · GPA 3.39</dd></div>
       <div><dt>Based in</dt><dd>Alexandria, Egypt · Remote-ready</dd></div>
     </dl>
   </div>
@@ -610,16 +626,18 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
 <div class="marquee" aria-hidden="true">
   <div class="mq-track" id="mqTrack">
     <div class="mq-set">
+      <span>On-Device LLM Inference</span><i>✦</i>
       <span>Retrieval-Augmented Generation</span><i>✦</i>
-      <span>Hybrid Dense + Sparse Search</span><i>✦</i>
-      <span>Contextual Retrieval</span><i>✦</i>
-      <span>Agentic Chunking</span><i>✦</i>
+      <span>Agentic Systems</span><i>✦</i>
       <span>Arabic NLP</span><i>✦</i>
-      <span>AraBERT Fine-Tuning</span><i>✦</i>
-      <span>Vector Databases</span><i>✦</i>
+      <span>Speech-to-Text</span><i>✦</i>
+      <span>Hybrid Dense + Sparse Search</span><i>✦</i>
+      <span>llama.cpp</span><i>✦</i>
+      <span>Whisper</span><i>✦</i>
+      <span>Docker</span><i>✦</i>
       <span>FastAPI</span><i>✦</i>
       <span>AWS EC2</span><i>✦</i>
-      <span>Prompt Engineering</span><i>✦</i>
+      <span>Clean Architecture</span><i>✦</i>
     </div>
   </div>
 </div>
@@ -636,21 +654,23 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
   <div class="about-grid">
     <div class="about-copy" data-reveal>
       <p>
-        I work on the unglamorous middle of AI systems — ingestion, chunking, retrieval —
-        because that is where most answers are <span class="ital">won or lost</span>.
-        A model is only ever as good as the context you hand it.
+        Most AI products send your voice, your documents and your keystrokes to someone else's
+        server. I keep asking whether they <span class="ital">have to</span> — and the answer is
+        usually no.
       </p>
       <p class="lede">
-        My flagship project exists in two parallel builds on purpose: one runs entirely on my own
-        machine with Ollama and ChromaDB, the other on an AWS EC2 instance with hosted models and
-        Pinecone. Same pipeline, two architectures — I wanted to feel what each one actually costs
-        in latency, money, and control rather than read about it.
+        EchoType is the clearest version of that argument: a dictation app that transcribes faster
+        than you speak, cleans the text with a language model, and inserts it at your cursor in any
+        application — with zero network calls. Whisper large-v3-turbo and Qwen2.5-3B both run on
+        your own hardware. It handles Arabic and English, right-to-left text, and code-switching
+        mid-sentence, because that is how people around me actually talk.
       </p>
       <p class="lede">
-        The rest of the work follows the same rule: pick the data, pick the model, and keep going
-        until there is a deployed interface at the end. Fine-tuning AraBERT on Arabic tweets and
-        serving it over FastAPI. Training a failure classifier on NASA turbofan telemetry and
-        putting it behind a dashboard. Nothing here stops at a notebook.
+        The same instinct runs through the rest: a RAG pipeline built twice, once fully local and
+        once on AWS, so I could feel what each architecture really costs; a terminal agent with a
+        path sandbox and confirmation gates, because an agent with shell access should have to ask.
+        Two months at Parot taught me the other half — reading someone else's codebase, respecting
+        its boundaries, and tracing a failure to its root instead of patching the symptom.
       </p>
     </div>
 
@@ -658,6 +678,7 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
       <dl>
         <dt>Name</dt><dd>Abdelrahman Ezz-Eldin</dd>
         <dt>Role</dt><dd>AI / ML Engineer · Computer Engineering student</dd>
+        <dt>Experience</dt><dd>Software Engineering Intern, Parot</dd>
         <dt>Location</dt><dd>Alexandria, Egypt</dd>
         <dt>Email</dt><dd><a href="mailto:a.3zz.eldin@gmail.com">a.3zz.eldin@gmail.com</a></dd>
         <dt>GitHub</dt><dd><a href="https://github.com/abdelrahman-ezz46" target="_blank" rel="noopener">@abdelrahman-ezz46</a></dd>
@@ -672,21 +693,117 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
   </div>
 
   <div class="stats" data-reveal data-delay="2">
-    <div class="stat"><b data-count="4" data-pad="2">00</b><span>Systems shipped end&#8209;to&#8209;end</span></div>
-    <div class="stat"><b data-count="6" data-pad="2">00</b><span>File modalities ingested</span></div>
-    <div class="stat"><b data-count="2" data-pad="2">00</b><span>Local + AWS deploy stacks</span></div>
+    <div class="stat"><b data-count="6" data-pad="2">00</b><span>Systems shipped end&#8209;to&#8209;end</span></div>
+    <div class="stat"><b data-count="0" data-pad="2">00</b><span>Cloud calls in EchoType</span></div>
+    <div class="stat"><b data-count="2" data-pad="2">00</b><span>Parallel RAG architectures</span></div>
     <div class="stat"><b data-count="87" data-suffix="%">0</b><span>Arabic sentiment accuracy</span></div>
   </div>
 </section>
 
-<!-- ══════════════════════════ 02 · WORK ══════════════════════════ -->
-<section class="sec wrap" id="work">
+<!-- ══════════════════════════ 02 · EXPERIENCE ══════════════════════════ -->
+<section class="sec wrap" id="experience">
   <div class="sec-head" data-reveal>
     <span class="sec-num">02</span>
+    <h2 class="sec-title">Experience</h2>
+    <span class="sec-rule" aria-hidden="true"></span>
+    <span class="sec-meta">Where I've shipped</span>
+  </div>
+
+  <article class="job" data-reveal>
+    <div class="job-head">
+      <h3 class="job-role">Software Engineering Intern<br><em>Parot</em></h3>
+      <span class="job-when">Jul – Aug 2026</span>
+    </div>
+
+    <ul class="job-list">
+      <li>Shipped features inside a <b>modular, layered frontend architecture</b> that separates feature
+        modules, shared application state and the API layer — working to an existing codebase's
+        conventions and boundaries rather than around them.</li>
+      <li>Integrated <b>REST and GraphQL APIs</b> behind a dedicated client layer with defensive failure
+        handling: retries on rate-limit and 5xx, timeouts and aborts, malformed JSON and empty
+        bodies — all verified against a fault-injection dev server.</li>
+      <li>Built and ran <b>containerised services with Docker</b> — image builds, volume mounts and
+        in-container debugging across Linux and Windows.</li>
+      <li>Developed an <b>error-pattern recognition habit</b>: tracing a failure from symptom to root
+        cause across the browser, network and container layers instead of patching the symptom.</li>
+    </ul>
+
+    <div class="pills">
+      <span class="pill">JavaScript</span><span class="pill">REST</span><span class="pill">GraphQL</span>
+      <span class="pill">Docker</span><span class="pill">Linux</span><span class="pill">Git</span>
+      <span class="pill">Layered architecture</span>
+    </div>
+  </article>
+</section>
+
+<!-- ══════════════════════════ 03 · WORK ══════════════════════════ -->
+<section class="sec wrap" id="work">
+  <div class="sec-head" data-reveal>
+    <span class="sec-num">03</span>
     <h2 class="sec-title">Selected work</h2>
     <span class="sec-rule" aria-hidden="true"></span>
-    <span class="sec-meta">Four systems · 2026</span>
+    <span class="sec-meta">Six systems · 2026</span>
   </div>
+
+  <article class="feature" data-reveal>
+    <div class="feat-top">
+      <div class="feat-tag">
+        <em>Flagship</em>
+        <span>Fully on-device · macOS &amp; Windows · Arabic + English</span>
+      </div>
+      <h2 class="feat-title">EchoType — voice dictation that never leaves your machine</h2>
+      <p class="feat-lede">
+        A privacy-first dictation app that inserts clean, formatted text at your cursor in any
+        application, with zero cloud calls. Speech recognition and text cleanup both run on your own
+        hardware; system-wide injection goes through the macOS Accessibility API. Shipped as a
+        self-contained native <code>.app</code> with automated tests.
+      </p>
+    </div>
+
+    <div class="feat-metrics">
+      <div><b>00</b><span>Cloud calls made</span></div>
+      <div><b>02</b><span>Platforms shipped</span></div>
+      <div><b>AR+EN</b><span>Bilingual, RTL-aware</span></div>
+      <div><b>3B</b><span>On-device cleanup model</span></div>
+    </div>
+
+    <p class="pipe-label">How it works</p>
+    <div class="pipe">
+      <div class="step">
+        <u>01</u><h4>Capture</h4>
+        <p>Voice-activity detection segments audio while you are still speaking, so transcription starts before you stop talking.</p>
+      </div>
+      <div class="step">
+        <u>02</u><h4>Transcribe</h4>
+        <p>Whisper large-v3-turbo, faster than real time — Apple MLX on Metal for macOS, faster-whisper on Windows.</p>
+      </div>
+      <div class="step">
+        <u>03</u><h4>Clean up</h4>
+        <p>Qwen2.5-3B runs in-process through llama.cpp to turn a raw transcript into formatted text, behind prompt-injection guards.</p>
+      </div>
+      <div class="step">
+        <u>04</u><h4>Speak either language</h4>
+        <p>Arabic and English are both first class: RTL handling, on-device Arabic&#8594;English speech translation, and code-switching mid-sentence.</p>
+      </div>
+      <div class="step">
+        <u>05</u><h4>Inject</h4>
+        <p>The finished text lands at the cursor in whatever application has focus — no clipboard, no copy-paste dance.</p>
+      </div>
+    </div>
+
+    <div class="feat-bottom">
+      <div class="pills">
+        <span class="pill">Python</span><span class="pill">Whisper large-v3-turbo</span>
+        <span class="pill">Apple MLX / Metal</span><span class="pill">faster-whisper</span>
+        <span class="pill">llama.cpp</span><span class="pill">Qwen2.5-3B</span>
+        <span class="pill">VAD streaming</span><span class="pill">macOS Accessibility API</span>
+        <span class="pill">Native .app</span>
+      </div>
+      <div class="feat-links">
+        <a class="ilink" href="https://github.com/abdelrahman-ezz46/echotype" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">&#8599;</span></a>
+      </div>
+    </div>
+  </article>
 
   <article class="feature" data-reveal>
     <div class="feat-top">
@@ -697,9 +814,9 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
       <h2 class="feat-title">Advanced Multimodal RAG Pipeline</h2>
       <p class="feat-lede">
         An end-to-end retrieval system over PDFs, Word documents, images, audio, video and source
-        code — built twice. One stack runs fully local on Ollama and ChromaDB; the other runs on
-        AWS EC2 with hosted models through the GitHub Models API and Pinecone for managed vector
-        search. Answers come back with source attribution and multi-turn history.
+        code — built twice. One stack runs fully local on Ollama and ChromaDB; the other on AWS EC2
+        with hosted models through the GitHub Models API and Pinecone for managed vector search.
+        Answers come back with source attribution and multi-turn history.
       </p>
     </div>
 
@@ -726,7 +843,7 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
       </div>
       <div class="step">
         <u>04</u><h4>Contextualise</h4>
-        <p>Anthropic's contextual retrieval: an LLM prepends a document-aware situating sentence to each chunk before embedding, cutting the context loss naive chunking causes.</p>
+        <p>Anthropic&#39;s contextual retrieval: an LLM prepends a document-aware situating sentence to each chunk before embedding, cutting the context loss naive chunking causes.</p>
       </div>
       <div class="step">
         <u>05</u><h4>Index</h4>
@@ -748,12 +865,10 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
         <span class="pill">Pinecone</span><span class="pill">GitHub Models API</span><span class="pill">AWS EC2</span>
         <span class="pill">BM25</span><span class="pill">RRF</span><span class="pill">Docling</span>
         <span class="pill">Whisper</span><span class="pill">LLaVA</span><span class="pill">Streamlit</span>
-        <span class="pill">Pydantic</span>
       </div>
       <div class="feat-links">
-        <a class="ilink" href="https://abdos-rag.duckdns.org/" target="_blank" rel="noopener">Live demo <span class="arw" aria-hidden="true">↗</span></a>
-        <a class="ilink" href="https://github.com/abdelrahman-ezz46/Advanced-Rag" target="_blank" rel="noopener">Repo · local <span class="arw" aria-hidden="true">↗</span></a>
-        <a class="ilink" href="https://github.com/abdelrahman-ezz46/Cloud_RAG_AWS" target="_blank" rel="noopener">Repo · AWS <span class="arw" aria-hidden="true">↗</span></a>
+        <a class="ilink" href="https://github.com/abdelrahman-ezz46/Advanced-Rag" target="_blank" rel="noopener">Repo &#183; local <span class="arw" aria-hidden="true">&#8599;</span></a>
+        <a class="ilink" href="https://github.com/abdelrahman-ezz46/Cloud_RAG_AWS" target="_blank" rel="noopener">Repo &#183; AWS <span class="arw" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
   </article>
@@ -761,28 +876,48 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
   <div class="proj-grid">
     <article class="proj" data-reveal>
       <div class="proj-head">
-        <span class="proj-idx">02 / Arabic NLP</span>
-        <span class="proj-metric">87% accuracy</span>
+        <span class="proj-idx">03 / Agents</span>
+        <span class="proj-metric">Human-in-the-loop</span>
       </div>
-      <h3>Arabic Sentiment Analyzer</h3>
+      <h3>Terminal AI Agent</h3>
       <p>
-        Fine-tuned HuggingFace AraBERT to classify sentiment in Arabic tweets — a dialect-heavy,
-        low-resource problem where off-the-shelf English models fall over — then served the trained
-        model as a REST API with FastAPI.
+        An autonomous agent that operates the local machine through a think&#8211;act&#8211;observe tool loop,
+        behind a provider-agnostic adapter that takes Claude or any OpenAI-compatible model. Safety is
+        structural: a path sandbox, destructive-command detection and confirmation gates. Two-tier
+        long-term memory recalls only goal-relevant facts per session &#8212; semantic search over
+        embeddings with a keyword fallback &#8212; so token usage stays flat as history grows.
       </p>
       <div class="pills">
-        <span class="pill">HuggingFace</span><span class="pill">AraBERT</span>
-        <span class="pill">FastAPI</span><span class="pill">scikit-learn</span><span class="pill">Pandas</span>
+        <span class="pill">Python</span><span class="pill">Tool loop</span><span class="pill">Embeddings</span>
+        <span class="pill">Cosine similarity</span><span class="pill">Sandboxing</span>
       </div>
-      <a class="ilink" href="https://github.com/abdelrahman-ezz46/NLP-customer-review" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="ilink" href="https://github.com/abdelrahman-ezz46/ai-agent-system" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">&#8599;</span></a>
     </article>
 
     <article class="proj" data-reveal data-delay="1">
       <div class="proj-head">
-        <span class="proj-idx">03 / LLM tooling</span>
+        <span class="proj-idx">04 / Arabic NLP</span>
+        <span class="proj-metric">87% accuracy</span>
+      </div>
+      <h3>Arabic Sentiment Analyzer</h3>
+      <p>
+        Fine-tuned AraBERT to classify sentiment in Arabic tweets &#8212; a dialect-heavy, low-resource
+        problem where off-the-shelf English models fall over &#8212; then served the trained model as a
+        REST API with FastAPI.
+      </p>
+      <div class="pills">
+        <span class="pill">HuggingFace</span><span class="pill">AraBERT</span>
+        <span class="pill">FastAPI</span><span class="pill">scikit-learn</span>
+      </div>
+      <a class="ilink" href="https://github.com/abdelrahman-ezz46/NLP-customer-review" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">&#8599;</span></a>
+    </article>
+
+    <article class="proj" data-reveal data-delay="2">
+      <div class="proj-head">
+        <span class="proj-idx">05 / LLM tooling</span>
         <span class="proj-metric">HF Spaces</span>
       </div>
-      <h3>AI Résumé Screener</h3>
+      <h3>AI R&#233;sum&#233; Screener</h3>
       <p>
         An LLM-powered tool that scores CVs against a job description and explains <em>why</em> each
         match scored the way it did. PDF parsing feeds a LangChain scoring chain, wrapped in a
@@ -792,17 +927,17 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
         <span class="pill">LangChain</span><span class="pill">OpenAI API</span>
         <span class="pill">PyMuPDF</span><span class="pill">Streamlit</span>
       </div>
-      <a class="ilink" href="https://github.com/abdelrahman-ezz46/AI-Resume-reader" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="ilink" href="https://github.com/abdelrahman-ezz46/AI-Resume-reader" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">&#8599;</span></a>
     </article>
 
-    <article class="proj" data-reveal data-delay="2">
+    <article class="proj" data-reveal data-delay="3">
       <div class="proj-head">
-        <span class="proj-idx">04 / Applied ML</span>
+        <span class="proj-idx">06 / Applied ML</span>
         <span class="proj-metric">91% precision</span>
       </div>
       <h3>Predictive Maintenance Dashboard</h3>
       <p>
-        A Random Forest classifier trained on NASA's turbofan degradation dataset (C-MAPSS) to
+        A Random Forest classifier trained on NASA&#39;s turbofan degradation dataset (C-MAPSS) to
         predict equipment failure before it happens, surfaced through an interactive dashboard so
         the prediction is legible to whoever has to act on it.
       </p>
@@ -810,15 +945,15 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
         <span class="pill">scikit-learn</span><span class="pill">Pandas</span><span class="pill">NumPy</span>
         <span class="pill">Matplotlib</span><span class="pill">Streamlit</span>
       </div>
-      <a class="ilink" href="https://github.com/abdelrahman-ezz46/predictive-maintenance-mvp" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">↗</span></a>
+      <a class="ilink" href="https://github.com/abdelrahman-ezz46/predictive-maintenance-mvp" target="_blank" rel="noopener">View repo <span class="arw" aria-hidden="true">&#8599;</span></a>
     </article>
   </div>
 </section>
 
-<!-- ══════════════════════════ 03 · STACK ══════════════════════════ -->
+<!-- ══════════════════════════ 04 · STACK ══════════════════════════ -->
 <section class="sec wrap" id="stack">
   <div class="sec-head" data-reveal>
-    <span class="sec-num">03</span>
+    <span class="sec-num">04</span>
     <h2 class="sec-title">Stack</h2>
     <span class="sec-rule" aria-hidden="true"></span>
     <span class="sec-meta">What I reach for</span>
@@ -827,31 +962,33 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
   <div class="matrix">
     <div class="row" data-reveal>
       <div class="row-label"><u>01</u> Languages</div>
-      <div class="pills"><span class="pill">Python</span><span class="pill">C</span><span class="pill">C++</span><span class="pill">SQL</span></div>
+      <div class="pills"><span class="pill">Python — primary</span><span class="pill">JavaScript</span><span class="pill">C</span><span class="pill">C++</span><span class="pill">SQL</span><span class="pill">Bash</span></div>
     </div>
     <div class="row" data-reveal>
       <div class="row-label"><u>02</u> AI / ML</div>
       <div class="pills">
-        <span class="pill">PyTorch</span><span class="pill">TensorFlow</span><span class="pill">HuggingFace Transformers</span>
-        <span class="pill">scikit-learn</span><span class="pill">LangChain</span><span class="pill">RAG · hybrid + contextual</span>
-        <span class="pill">Prompt engineering</span>
+        <span class="pill">PyTorch</span><span class="pill">TensorFlow</span><span class="pill">scikit-learn</span>
+        <span class="pill">HuggingFace Transformers</span><span class="pill">LangChain</span>
+        <span class="pill">Fine-tuning</span><span class="pill">RAG — hybrid + contextual</span>
+        <span class="pill">Agentic systems</span><span class="pill">Prompt engineering</span>
+        <span class="pill">On-device inference — llama.cpp</span>
       </div>
     </div>
     <div class="row" data-reveal>
-      <div class="row-label"><u>03</u> Retrieval / Vector</div>
-      <div class="pills"><span class="pill">ChromaDB</span><span class="pill">Pinecone</span><span class="pill">BM25</span><span class="pill">nomic-embed-text</span><span class="pill">Reciprocal Rank Fusion</span></div>
+      <div class="row-label"><u>03</u> Retrieval / Data</div>
+      <div class="pills"><span class="pill">ChromaDB</span><span class="pill">Pinecone</span><span class="pill">BM25</span><span class="pill">nomic-embed-text</span><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span></div>
     </div>
     <div class="row" data-reveal>
-      <div class="row-label"><u>04</u> Data</div>
-      <div class="pills"><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span><span class="pill">Seaborn</span></div>
+      <div class="row-label"><u>04</u> Cloud / Deployment</div>
+      <div class="pills"><span class="pill">AWS EC2</span><span class="pill">Docker</span><span class="pill">FastAPI</span><span class="pill">REST / GraphQL</span><span class="pill">Ollama</span><span class="pill">Git / GitHub</span><span class="pill">Linux</span></div>
     </div>
     <div class="row" data-reveal>
-      <div class="row-label"><u>05</u> Cloud / Deploy</div>
-      <div class="pills"><span class="pill">AWS EC2</span><span class="pill">Ollama</span><span class="pill">Hugging Face Spaces</span><span class="pill">FastAPI</span><span class="pill">Streamlit</span></div>
+      <div class="row-label"><u>05</u> Architectures</div>
+      <div class="pills"><span class="pill">Clean Architecture</span><span class="pill">N-Tier</span><span class="pill">Vertical Slice</span><span class="pill">Repository Pattern</span><span class="pill">MVC</span></div>
     </div>
     <div class="row" data-reveal>
-      <div class="row-label"><u>06</u> Tooling</div>
-      <div class="pills"><span class="pill">Git / GitHub</span><span class="pill">Docling</span><span class="pill">Whisper</span><span class="pill">Pydantic</span><span class="pill">Jupyter</span><span class="pill">Google Colab</span></div>
+      <div class="row-label"><u>06</u> Speech / Multimodal</div>
+      <div class="pills"><span class="pill">Whisper</span><span class="pill">LLaVA</span></div>
     </div>
     <div class="row" data-reveal>
       <div class="row-label"><u>07</u> Spoken</div>
@@ -860,10 +997,10 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
   </div>
 </section>
 
-<!-- ══════════════════════════ 04 · EDUCATION ══════════════════════════ -->
+<!-- ══════════════════════════ 05 · EDUCATION ══════════════════════════ -->
 <section class="sec wrap" id="education">
   <div class="sec-head" data-reveal>
-    <span class="sec-num">04</span>
+    <span class="sec-num">05</span>
     <h2 class="sec-title">Education &amp; certification</h2>
     <span class="sec-rule" aria-hidden="true"></span>
     <span class="sec-meta">Proof of learning</span>
@@ -876,12 +1013,9 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
         <span class="yr">Expected 2028</span>
       </div>
       <p class="org">Pharos University in Alexandria</p>
-      <p class="sub">Relevant coursework</p>
+      <p class="sub">Standing</p>
       <div class="pills">
-        <span class="pill">Data Structures &amp; Algorithms</span><span class="pill">Linear Algebra</span>
-        <span class="pill">Probability &amp; Statistics</span><span class="pill">Digital Systems</span>
-        <span class="pill">Computer Architecture</span><span class="pill">Operating Systems</span>
-        <span class="pill">Digital Signal Processing</span>
+        <span class="pill">GPA 3.39 / 4.0</span><span class="pill">Alexandria, Egypt</span>
       </div>
     </article>
 
@@ -915,7 +1049,6 @@ h1.hero-title{font-size:clamp(44px,10.2vw,168px);max-width:16ch}
     <nav class="foot-links" data-reveal data-delay="2" aria-label="Elsewhere">
       <a class="ilink" href="https://github.com/abdelrahman-ezz46" target="_blank" rel="noopener">GitHub <span class="arw" aria-hidden="true">↗</span></a>
       <a class="ilink" href="https://www.linkedin.com/in/abdelrahman-ezz-44011a392/" target="_blank" rel="noopener">LinkedIn <span class="arw" aria-hidden="true">↗</span></a>
-      <a class="ilink" href="https://abdos-rag.duckdns.org/" target="_blank" rel="noopener">Live RAG demo <span class="arw" aria-hidden="true">↗</span></a>
       <a class="ilink" href="AbdelrahmanEzz_CV.pdf" target="_blank" rel="noopener">Résumé PDF <span class="arw" aria-hidden="true">↗</span></a>
     </nav>
 
